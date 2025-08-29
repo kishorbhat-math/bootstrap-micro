@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling>=1.12"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bootstrap-micro"
+version = "0.1.0"
+description = "Tiny bootstrap CI helper with BCa option and tests"
+readme = "README.md"
+authors = [{ name = "Kishor Bhat" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+]
+
+[project.urls]
+Homepage = "https://github.com/kishorbhat-math/bootstrap-micro"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/utils"]
